@@ -1,0 +1,2 @@
+# Materials
+Bulgarian ordinance, annexes and official designations are normative material, reproduced as legal reference under Bulgarian Copyright and Neighbouring Rights Act art. 4 item 1 (чл. 4, т. 1). The government's publication is the authoritative source. Original interface, editorial translations, illustration templates, landscape and code are supplied for use, modification and publication with this project. System fonts only. No Wikimedia files or other third-party asset packs are used.
