@@ -1,5 +1,5 @@
 # ПЪТ • Bulgarian Road Signs
-Open PAT_Bulgarian_Road_Signs.html in a modern browser. No installation or connection needed. Choose EN, БГ or BOTH. Bulgarian words remain visible in language exercises. Tap a sign for details, use the magnifier for a closer look and mark it studied. In Learn, tap the card to reveal or swipe to skip. Ratings schedule your next review. The menu opens progress, saved signs and preferences.
+Open index.html in a modern browser. No installation or connection needed. Choose EN, БГ or BOTH. Bulgarian words remain visible in language exercises. Tap a sign for details, use the magnifier for a closer look and mark it studied. In Learn, tap the card to reveal or swipe to skip. Ratings schedule your next review. The menu opens progress, saved signs and preferences.
 
 Local progress belongs to one browser and address. Private browsing, file viewers and file:// storage policies may prevent persistence. Speech depends on an installed Bulgarian voice and may require a connection. Use only when safely parked. This study aid is not an authoritative legal text or an exam simulator.
 
@@ -13,3 +13,7 @@ The home practice shortcuts start a shuffled deck or fresh five-question quiz. U
 
 ## Български
 Отвори HTML файла в браузър. Избери БГ или BOTH. В „Знаци“ търси по код или дума. В „Учене“ разкрий картата и оцени отговора. От менюто избери „Напредък“ за архив на данните. В „Език“ отбелязвай научените думи. Гласът зависи от устройството. За инсталиране на телефон използвай сайта през HTTPS и добавяне към началния екран. Учи само когато не шофираш. Помагалото не замества актуалните нормативни актове.
+
+
+## Catalog quality revision
+211 distinct sign codes, including separate railway approach markers and grouped mirror variants. All figures are scalable vectors, and every sign detail has a substantive English/Bulgarian explanation and a link to its specific ordinance article. See CATALOG_AUDIT.json and SOURCES.md for the audit and primary sources. Figures are educational approximations of legal examples, not engineering artwork.

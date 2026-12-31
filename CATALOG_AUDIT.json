@@ -1,0 +1,1694 @@
+{
+  "source": "ДВ 101/05.12.2023",
+  "count": 211,
+  "entries": [
+    {
+      "id": 2,
+      "code": "А1",
+      "article": 24,
+      "annex": 1,
+      "method": "verified-vector",
+      "svg_sha256": "b2e46ca2fffba9b9e1b837edafe22c7c72f9a138cf9a032bbcba652aa3b74342"
+    },
+    {
+      "id": 3,
+      "code": "А2",
+      "article": 24,
+      "annex": 1,
+      "method": "verified-vector",
+      "svg_sha256": "2841158e4548294891a33a64dec7dd5ff5eba83cc5af0d771ece960bd69e743a"
+    },
+    {
+      "id": 4,
+      "code": "А3",
+      "article": 24,
+      "annex": 1,
+      "method": "verified-vector",
+      "svg_sha256": "b5279b8763eb9a1b621dea7889b784cd40f534040d3a1d0b53c5ed2d9ba892fd"
+    },
+    {
+      "id": 5,
+      "code": "А4",
+      "article": 24,
+      "annex": 1,
+      "method": "verified-vector",
+      "svg_sha256": "18597ad6bc8f76860a1fe42c0febc249eca9f8341c1483ab8a248c8aee62cfa9"
+    },
+    {
+      "id": 6,
+      "code": "А5",
+      "article": 25,
+      "annex": 1,
+      "method": "verified-vector",
+      "svg_sha256": "3b6edffd5e0001f7ffb153a9a8b759632318128204e177e2dfffb34fe126d189"
+    },
+    {
+      "id": 7,
+      "code": "А6",
+      "article": 25,
+      "annex": 1,
+      "method": "verified-vector",
+      "svg_sha256": "62a53b16ddce7c1744b5b0b96d70c5c609e333f39c9ebe39f223b5c56bd3f3cb"
+    },
+    {
+      "id": 8,
+      "code": "А7",
+      "article": 26,
+      "annex": 1,
+      "method": "verified-vector",
+      "svg_sha256": "9badcb8571bc7713d253c44759caff6a72746b017ae904b332e1f6fa6e1ccc1b"
+    },
+    {
+      "id": 9,
+      "code": "А8",
+      "article": 26,
+      "annex": 1,
+      "method": "verified-vector",
+      "svg_sha256": "5081459f5ed6bba0107cc5438e961b3a874263d76ff2f8592fcef2e708f5137a"
+    },
+    {
+      "id": 10,
+      "code": "А9",
+      "article": 26,
+      "annex": 1,
+      "method": "verified-vector",
+      "svg_sha256": "b954b13dadeb123881379c462b16febd973254f8bdbb3c4f45cb1ddd38c67632"
+    },
+    {
+      "id": 11,
+      "code": "А10",
+      "article": 27,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "3a888a79607570fc656d26c0f4784bda280cdbabbaf57b2220a1be1624ae0225"
+    },
+    {
+      "id": 12,
+      "code": "А11",
+      "article": 27,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "ca8b297689f857630a860a0bccf0817a1bda298e8ad1736e1cd92e51e98206b4"
+    },
+    {
+      "id": 13,
+      "code": "А12",
+      "article": 28,
+      "annex": 1,
+      "method": "verified-vector",
+      "svg_sha256": "aae7a3e5fb8a58ccebb190e677ceba556cd68d21888fd4b6d0ad5d144e3cf23c"
+    },
+    {
+      "id": 14,
+      "code": "А13",
+      "article": 29,
+      "annex": 1,
+      "method": "verified-vector",
+      "svg_sha256": "b976bdef2f13a69724c60a9d44cc63182ea5db982400c5535f1f3e7b2f1aef9b"
+    },
+    {
+      "id": 15,
+      "code": "А14",
+      "article": 30,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "4940423672ef482ada7bf7c7bff6e57646ca391357b95c1074c28b70e1473b41"
+    },
+    {
+      "id": 16,
+      "code": "А15",
+      "article": 31,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "cf930bfadf515e4f3a6c73531db3065831575639faf356e8fe43675bc9b29df9"
+    },
+    {
+      "id": 17,
+      "code": "А16",
+      "article": 32,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "5d3b327b6b01adefbe8bcc99c293c08e7202f09b5df72e5623dd1985cb1e2c91"
+    },
+    {
+      "id": 18,
+      "code": "А17",
+      "article": 33,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "b4dff1715601bf1e90aea6c0f73cfbfe5b9066ca2495c7cfb9826dfd70500080"
+    },
+    {
+      "id": 19,
+      "code": "А18",
+      "article": 34,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "d05594f8f28549462be9a168de73e7a778afbcfdb46cffa6c1866528996246fe"
+    },
+    {
+      "id": 20,
+      "code": "А19",
+      "article": 35,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "cb35aa953293e0af0770d9194bca90c1b46e94317d889a3c805bd9e12c484624"
+    },
+    {
+      "id": 21,
+      "code": "А20",
+      "article": 36,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "8304c11fef03af8ec2bc1de3e74919bff6cce3505c4d36b05392a2e6224bab21"
+    },
+    {
+      "id": 22,
+      "code": "А21",
+      "article": 37,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "0c7b25896b6b64f64a3f6613a8d035a889404a0c9325dcf25d35c39d95545ed7"
+    },
+    {
+      "id": 23,
+      "code": "А22",
+      "article": 37,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "b082b4dfa119bd7b094f3ca498948eae94da66189a03311c9b7a6d3d04f97c84"
+    },
+    {
+      "id": 24,
+      "code": "А23",
+      "article": 38,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "cc28127bbcb2347c09a993be1c186ce99d5c49228e30e036beb74cb330941971"
+    },
+    {
+      "id": 25,
+      "code": "А24",
+      "article": 39,
+      "annex": 1,
+      "method": "verified-vector",
+      "svg_sha256": "b2bfa76b7019f5ef0c76547e6e7053514f9d509b88725f0db1e2cdfa919690b4"
+    },
+    {
+      "id": 26,
+      "code": "А25",
+      "article": 40,
+      "annex": 1,
+      "method": "verified-vector",
+      "svg_sha256": "ff1743e7ec08df8799909641711730d66db19193bcbb8b45a58a63d305c0bcad"
+    },
+    {
+      "id": 27,
+      "code": "А26",
+      "article": 41,
+      "annex": 1,
+      "method": "verified-vector",
+      "svg_sha256": "90302d1cb140f9bd0cd79bf0a5049e4aeb5a91ee28953a307931531b8e73a11a"
+    },
+    {
+      "id": 28,
+      "code": "А27",
+      "article": 41,
+      "annex": 1,
+      "method": "verified-vector",
+      "svg_sha256": "5ee57c1f8fd1b9071cc264d76531abec0568d50998ab761c0b1a89739aa268c5"
+    },
+    {
+      "id": 29,
+      "code": "А28",
+      "article": 41,
+      "annex": 1,
+      "method": "verified-vector",
+      "svg_sha256": "5ac5e8d4dbb8f38ca8e565edbd86c8ef848b04b211a4eef5d3fb49aa7683499f"
+    },
+    {
+      "id": 30,
+      "code": "А29",
+      "article": 42,
+      "annex": 1,
+      "method": "verified-vector",
+      "svg_sha256": "936e9bb0edd31c2f6d7e1446ea411a62d6d139cd3769b3496ab21cb97eb41777"
+    },
+    {
+      "id": 31,
+      "code": "А30",
+      "article": 43,
+      "annex": 1,
+      "method": "verified-vector",
+      "svg_sha256": "6bdd6ea1c21d212378e09323517575f2309b9fbe7d9b2c168669b7311ef1654c"
+    },
+    {
+      "id": 32,
+      "code": "А31",
+      "article": 44,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "f81c1814a40dac56a7c5dbd5a55a01c54258272ee376c0064f449f4d28ad59b5"
+    },
+    {
+      "id": 33,
+      "code": "А32",
+      "article": 45,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "af1557c4bab23e43fa8997d18f941bea897b0032841d78b3d2a49c12496b1b20"
+    },
+    {
+      "id": 34,
+      "code": "А33",
+      "article": 45,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "c93a87f12d37a9005c1673b1565a011f7ec2fc85ca91526f7da7da2e98b5e1f8"
+    },
+    {
+      "id": 35,
+      "code": "А34.1",
+      "article": 46,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "422bf25326874f36f6c64a5aa11e63a5ebd5e3d4d9c377fcff2105968e764106"
+    },
+    {
+      "id": 36,
+      "code": "А34.2",
+      "article": 46,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "a8830c8df2218d4b54ded677ba8ed92a84fae046031f149182bd63f27627690b"
+    },
+    {
+      "id": 37,
+      "code": "А35.1",
+      "article": 47,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "d02540dc3942a16b5fd21f295b30a8f020e9d5a062b8bd602786de7f84f8dd4a"
+    },
+    {
+      "id": 213,
+      "code": "А35.2",
+      "article": 47,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "8c31c0c649002efd62ff70a51a7272633fd36034e9bf8a333659991e64c8fdf0"
+    },
+    {
+      "id": 214,
+      "code": "А35.3",
+      "article": 47,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "ca820c4dc7943888cdad4e0a5a8884c6510e42edb73aa06e5fe600376907351e"
+    },
+    {
+      "id": 38,
+      "code": "А36",
+      "article": 48,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "c079643f84c3a6f04114149cf80f3f3d78c6066928bbfb42ab0f91afbc612f94"
+    },
+    {
+      "id": 39,
+      "code": "А37",
+      "article": 49,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "8bcc770a37be1353acbeff70468f2d44bba324e310e966d706ba092f52fce8ae"
+    },
+    {
+      "id": 40,
+      "code": "А38",
+      "article": 50,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "751f0aa60dfcbdf46cb736e8328b86683c62b486414ed4a627954059585d755d"
+    },
+    {
+      "id": 41,
+      "code": "А39",
+      "article": 51,
+      "annex": 1,
+      "method": "verified-vector",
+      "svg_sha256": "a6c4313422e81b7168cb2a04d4f6be09a755b93e8bc857cc96095647564e7783"
+    },
+    {
+      "id": 42,
+      "code": "А40",
+      "article": 52,
+      "annex": 1,
+      "method": "verified-vector",
+      "svg_sha256": "fdcfebb2e35f401ff33fa005941e06daff2c212a088ee659a1312c06d4f65694"
+    },
+    {
+      "id": 43,
+      "code": "А41",
+      "article": 53,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "e68e273353bac53267b84f817568d428496fadc6976b6202335bbf9385c9b19d"
+    },
+    {
+      "id": 44,
+      "code": "А42",
+      "article": 54,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "c3a2d00f0a9fc8b846a72d2f3cda8a8243fe8802609126b12665c097a48bda48"
+    },
+    {
+      "id": 45,
+      "code": "А43",
+      "article": 55,
+      "annex": 1,
+      "method": "redrawn",
+      "svg_sha256": "b1a1c92795b64eebc628f84edf363ba8be1a04832c746f8a1abe68f5c804403c"
+    },
+    {
+      "id": 46,
+      "code": "Б1",
+      "article": 59,
+      "annex": 2,
+      "method": "verified-vector",
+      "svg_sha256": "721ad6e77da4d35f7a8770bee3da3ca3dbda3f59e792f93ad8c4b4bcf98cb1fe"
+    },
+    {
+      "id": 47,
+      "code": "Б2",
+      "article": 60,
+      "annex": 2,
+      "method": "redrawn",
+      "svg_sha256": "efa56fc44d6ecbee3c3eba4eb14ed5371ddc70f71b36cd7db05dc2b85ed52fd7"
+    },
+    {
+      "id": 48,
+      "code": "Б3",
+      "article": 61,
+      "annex": 2,
+      "method": "verified-vector",
+      "svg_sha256": "d5202524836ed55035ffbfe4513cda17f654c6fdadba5e71fb7871515b34c5f3"
+    },
+    {
+      "id": 49,
+      "code": "Б4",
+      "article": 62,
+      "annex": 2,
+      "method": "verified-vector",
+      "svg_sha256": "63a6e9c4e7e483df916ed06c8e1f805b3f9a8d74c880f2d8ca214997ede75469"
+    },
+    {
+      "id": 50,
+      "code": "Б5",
+      "article": 63,
+      "annex": 2,
+      "method": "verified-vector",
+      "svg_sha256": "3e2e20208cbe4dd214c69d524dffe4292f44e007f4ca428cfe21e36e9f115aaf"
+    },
+    {
+      "id": 51,
+      "code": "Б6",
+      "article": 64,
+      "annex": 2,
+      "method": "verified-vector",
+      "svg_sha256": "35be8e9c90d006f267e22bd436d395d581296afcab734b01fe95c6a65bf66b11"
+    },
+    {
+      "id": 52,
+      "code": "В1",
+      "article": 71,
+      "annex": 3,
+      "method": "verified-vector",
+      "svg_sha256": "882858b660e04a88ea84e219203f5fad764f18e6b2fd781ce6011441819fc23b"
+    },
+    {
+      "id": 53,
+      "code": "В2",
+      "article": 72,
+      "annex": 3,
+      "method": "verified-vector",
+      "svg_sha256": "ec338b746c698fa1305bcde2bed60378cc52b2a3e3039376ca936ad9364ab78d"
+    },
+    {
+      "id": 54,
+      "code": "В3",
+      "article": 73,
+      "annex": 3,
+      "method": "redrawn",
+      "svg_sha256": "222c80c0e11f6723446523dc24ead87310103a54b41ce310516b976e73714f6f"
+    },
+    {
+      "id": 55,
+      "code": "В4",
+      "article": 73,
+      "annex": 3,
+      "method": "redrawn",
+      "svg_sha256": "77a45f6eb1b7d31e178ca37cc2b865f61968a32c2811d1e96b79215d282663c1"
+    },
+    {
+      "id": 56,
+      "code": "В5",
+      "article": 73,
+      "annex": 3,
+      "method": "refined-vector",
+      "svg_sha256": "3b48e22d8c16a2e16ab2a5dee3034348a0f41c19e39918aeeb7c3edb45cdbeec"
+    },
+    {
+      "id": 57,
+      "code": "В6",
+      "article": 73,
+      "annex": 3,
+      "method": "refined-vector",
+      "svg_sha256": "c29d295573743d670e17f5ac4066ae918d2039eaccefc2dd6f7dc557e8831b76"
+    },
+    {
+      "id": 58,
+      "code": "В7",
+      "article": 73,
+      "annex": 3,
+      "method": "refined-vector",
+      "svg_sha256": "481adda2ab7a8668a770f5ff45989c398ec3f6cdc893323bc3c0835f76cdb14c"
+    },
+    {
+      "id": 59,
+      "code": "В8",
+      "article": 73,
+      "annex": 3,
+      "method": "refined-vector",
+      "svg_sha256": "717f43880a73682a070989dcad00dc5e71aeafa23295e5758db90485af53c1f4"
+    },
+    {
+      "id": 60,
+      "code": "В9",
+      "article": 73,
+      "annex": 3,
+      "method": "redrawn",
+      "svg_sha256": "4c9272379b59c70cb0e3af5cefaad86daf718620237b91b1fee04057c27dff72"
+    },
+    {
+      "id": 61,
+      "code": "В10",
+      "article": 73,
+      "annex": 3,
+      "method": "refined-vector",
+      "svg_sha256": "2f4c5388cdf156264168c286705acafaa9902a48d4d51a3225196bfeb22903b0"
+    },
+    {
+      "id": 62,
+      "code": "В11",
+      "article": 73,
+      "annex": 3,
+      "method": "refined-vector",
+      "svg_sha256": "c459c57ed4152ff79894555828d545b5b55b0f527b55c9dd8ee918fda598027d"
+    },
+    {
+      "id": 63,
+      "code": "В12",
+      "article": 73,
+      "annex": 3,
+      "method": "refined-vector",
+      "svg_sha256": "c02dd0bfe45c775ffbd022e378d33baebab7228bf7bbaf39e72c6c1fbc2647e2"
+    },
+    {
+      "id": 64,
+      "code": "В13",
+      "article": 73,
+      "annex": 3,
+      "method": "redrawn",
+      "svg_sha256": "47b9136e345402416543485eba37c46949c99a867b09e34b272be65f3380c691"
+    },
+    {
+      "id": 65,
+      "code": "В14",
+      "article": 73,
+      "annex": 3,
+      "method": "redrawn",
+      "svg_sha256": "800a1256296dad4c067a401f9ce454b326b795571a4f33184e43ea8dae1008fc"
+    },
+    {
+      "id": 66,
+      "code": "В15",
+      "article": 76,
+      "annex": 3,
+      "method": "redrawn",
+      "svg_sha256": "449b77d0442891f55b8d4db625ba39c0b3873f92ac6d4a84d1b890cac128834a"
+    },
+    {
+      "id": 67,
+      "code": "В16",
+      "article": 77,
+      "annex": 3,
+      "method": "redrawn",
+      "svg_sha256": "79b75edb5bef5158e938bc849181f49745cd6be67f6bb38f154271fd75a64e61"
+    },
+    {
+      "id": 68,
+      "code": "В17",
+      "article": 78,
+      "annex": 3,
+      "method": "redrawn",
+      "svg_sha256": "7a6126d74c388ccb5f692cf0f675692f7a0c6af47336b0327c82b4193ef0d1ac"
+    },
+    {
+      "id": 69,
+      "code": "В18",
+      "article": 79,
+      "annex": 3,
+      "method": "verified-vector",
+      "svg_sha256": "a4eef0e3cbaa49b52a5054f51be7d90dab5edda538ed6e1f9da117086de53a95"
+    },
+    {
+      "id": 70,
+      "code": "В19",
+      "article": 79,
+      "annex": 3,
+      "method": "redrawn",
+      "svg_sha256": "c779cb16f0835cc1e03cdbcfbc638515c5bb02617f4ec101a5d96d97d83e15a6"
+    },
+    {
+      "id": 71,
+      "code": "В20",
+      "article": 81,
+      "annex": 3,
+      "method": "redrawn",
+      "svg_sha256": "96f342f0757a074442d6ad68211c4e2b5f9fe25332c48fc65f54cd4532d7f16e"
+    },
+    {
+      "id": 72,
+      "code": "В21",
+      "article": 82,
+      "annex": 3,
+      "method": "verified-vector",
+      "svg_sha256": "730799262381548b4fa98be80c7bd465313e001378b42224b9cd98affefd9998"
+    },
+    {
+      "id": 73,
+      "code": "В22",
+      "article": 82,
+      "annex": 3,
+      "method": "verified-vector",
+      "svg_sha256": "52e6873ea8e19700b84b9b7a382735f4f6c0e3d04ddb5c6ad9c6f22828885a86"
+    },
+    {
+      "id": 74,
+      "code": "В23",
+      "article": 82,
+      "annex": 3,
+      "method": "verified-vector",
+      "svg_sha256": "d8f8ffd54047edc7f0d566da813a4b02c128ef9fa769434b408370b6011d59c6"
+    },
+    {
+      "id": 75,
+      "code": "В24",
+      "article": 83,
+      "annex": 3,
+      "method": "refined-vector",
+      "svg_sha256": "86f3ff57bdcd2da843dbd41ae7dae2178c9f32e5fc7fede8cb84d8418ce5cba6"
+    },
+    {
+      "id": 76,
+      "code": "В25",
+      "article": 84,
+      "annex": 3,
+      "method": "refined-vector",
+      "svg_sha256": "1064f4589dcd57a8d92891e0f5236168d0a6d54fc5a5b3f97dce2f3f19348aec"
+    },
+    {
+      "id": 77,
+      "code": "В26",
+      "article": 86,
+      "annex": 3,
+      "method": "verified-vector",
+      "svg_sha256": "2c150ac68d6a81d907b891b4f9ae70d0fb5b1d5027fb3e1ec0a85e1889397157"
+    },
+    {
+      "id": 78,
+      "code": "В27",
+      "article": 87,
+      "annex": 3,
+      "method": "verified-vector",
+      "svg_sha256": "0517f29a3933498149ce24d6320be23a5f410c0932a1c1f7397b99e785954b1d"
+    },
+    {
+      "id": 79,
+      "code": "В28",
+      "article": 87,
+      "annex": 3,
+      "method": "verified-vector",
+      "svg_sha256": "d6e1f7f725db1b43981dc8527ea2d49c9e79969499af512730fafd6f99645ad9"
+    },
+    {
+      "id": 80,
+      "code": "В29",
+      "article": 88,
+      "annex": 3,
+      "method": "verified-vector",
+      "svg_sha256": "d242914afe4fcc288937ade79f6fede90b8c494152c54a990e823eb65548fa05"
+    },
+    {
+      "id": 81,
+      "code": "В30",
+      "article": 89,
+      "annex": 3,
+      "method": "redrawn",
+      "svg_sha256": "c59f2b53afca2804564a6e52de1fa3a1a0bb111920ed310107286e8f0d12dc7f"
+    },
+    {
+      "id": 82,
+      "code": "В31",
+      "article": 90,
+      "annex": 3,
+      "method": "refined-vector",
+      "svg_sha256": "43390e3b044c9f2c0ce1ca2fe4e5bd47188e3887646716a4ae0cde5045b35862"
+    },
+    {
+      "id": 83,
+      "code": "В32",
+      "article": 90,
+      "annex": 3,
+      "method": "refined-vector",
+      "svg_sha256": "6ffaefd4a126c3be8773c0c98f3ba3da269870279ad6f4b7557baeb336736a83"
+    },
+    {
+      "id": 84,
+      "code": "В33",
+      "article": 90,
+      "annex": 3,
+      "method": "verified-vector",
+      "svg_sha256": "f29137428a849cc83e6b54792f87adbce8e5086e2fc050489c60f80817bfb2d0"
+    },
+    {
+      "id": 85,
+      "code": "В34",
+      "article": 90,
+      "annex": 3,
+      "method": "verified-vector",
+      "svg_sha256": "dead4b0513b69a48b2647d8b5e5d7d9cf080fd803bbe238cd7807de5a9b87eb4"
+    },
+    {
+      "id": 86,
+      "code": "Г1",
+      "article": 94,
+      "annex": 4,
+      "method": "verified-vector",
+      "svg_sha256": "cb6f2a87a0f9a86b8397231303dbbc40b2fb93c42cf37c41dd3c61d875bcaef4"
+    },
+    {
+      "id": 87,
+      "code": "Г2",
+      "article": 94,
+      "annex": 4,
+      "method": "verified-vector",
+      "svg_sha256": "81e2b0bb930e2994fd11220edd063ba9e1d5de42712e65e433a70e903d1f09b3"
+    },
+    {
+      "id": 88,
+      "code": "Г3",
+      "article": 94,
+      "annex": 4,
+      "method": "verified-vector",
+      "svg_sha256": "5258e1147dd3e6f3b553cc90fb8fdbf2e661ece392cbe74716e9247859406501"
+    },
+    {
+      "id": 89,
+      "code": "Г4",
+      "article": 94,
+      "annex": 4,
+      "method": "verified-vector",
+      "svg_sha256": "a5d01f7f9d2911b683227b5752e7f0ad2ca623e995be95018b63fd9b3f76b520"
+    },
+    {
+      "id": 90,
+      "code": "Г5",
+      "article": 94,
+      "annex": 4,
+      "method": "verified-vector",
+      "svg_sha256": "dd86385e815f2fc3835ee00e28d92c1f851ddfc88787474605defa976312d2cb"
+    },
+    {
+      "id": 91,
+      "code": "Г6",
+      "article": 94,
+      "annex": 4,
+      "method": "verified-vector",
+      "svg_sha256": "adcb543d5c0be9147b97999b860896a43be29fc68d7ea881efcc1a488f760bab"
+    },
+    {
+      "id": 92,
+      "code": "Г7",
+      "article": 95,
+      "annex": 4,
+      "method": "verified-vector",
+      "svg_sha256": "995950af7dac69a0ca7bcc574dd4d19288452021a54ec36efe258c9ab354b66f"
+    },
+    {
+      "id": 93,
+      "code": "Г8",
+      "article": 95,
+      "annex": 4,
+      "method": "verified-vector",
+      "svg_sha256": "0fdcd22fb6122ec050f36e47cfd258ad3cbd20d83e83c64bd22577b3dd6ab37d"
+    },
+    {
+      "id": 94,
+      "code": "Г9",
+      "article": 96,
+      "annex": 4,
+      "method": "verified-vector",
+      "svg_sha256": "5c56d24a0a43ffd1b890dfc6935931c55cd453870d4cd538c2b97dd0a74665b8"
+    },
+    {
+      "id": 95,
+      "code": "Г10",
+      "article": 96,
+      "annex": 4,
+      "method": "verified-vector",
+      "svg_sha256": "4f618b8058a8524043c86a2fae839d77b1d0f1b06d2cd592d66bee2994366b0f"
+    },
+    {
+      "id": 96,
+      "code": "Г11",
+      "article": 97,
+      "annex": 4,
+      "method": "verified-vector",
+      "svg_sha256": "230c7530fff5d234a63a96c38ae7262899048db3ba0765e38806e95c26621ecd"
+    },
+    {
+      "id": 97,
+      "code": "Г12",
+      "article": 98,
+      "annex": 4,
+      "method": "verified-vector",
+      "svg_sha256": "3989435b8d4b0848cbb09708bc39de2ad1d0f596a98743775f309d5e6c110b58"
+    },
+    {
+      "id": 98,
+      "code": "Г13",
+      "article": 99,
+      "annex": 4,
+      "method": "redrawn",
+      "svg_sha256": "e7144370e8f2b643208ff86a11b8a7a0ea78594fc6e0facf3c82f4a0ae48abf1"
+    },
+    {
+      "id": 99,
+      "code": "Г14а",
+      "article": 100,
+      "annex": 4,
+      "method": "refined-vector",
+      "svg_sha256": "468551a37703f03b69dcc336c5291af013d26fb5884d474506d63079e8b8aad2"
+    },
+    {
+      "id": 100,
+      "code": "Г14б",
+      "article": 100,
+      "annex": 4,
+      "method": "refined-vector",
+      "svg_sha256": "4fb39e2853685d7671d8a5323306c9e3b8b8607bebd6d689af258aa8e35ebb60"
+    },
+    {
+      "id": 101,
+      "code": "Г15а",
+      "article": 100,
+      "annex": 4,
+      "method": "refined-vector",
+      "svg_sha256": "f5b9f38a9459aced6e3268b693aaf9014a8a96753455447b787646ff605775ce"
+    },
+    {
+      "id": 102,
+      "code": "Г15б",
+      "article": 100,
+      "annex": 4,
+      "method": "refined-vector",
+      "svg_sha256": "19be67fe282e0a10f6f3655dfa7573cb9713288a78542105ca79b396f319e72b"
+    },
+    {
+      "id": 103,
+      "code": "Г16а",
+      "article": 100,
+      "annex": 4,
+      "method": "refined-vector",
+      "svg_sha256": "cee38545ead7b7ad6b6fe0e6417e4ecfe04c708622a51a050960fac56d55a416"
+    },
+    {
+      "id": 104,
+      "code": "Г16б",
+      "article": 100,
+      "annex": 4,
+      "method": "refined-vector",
+      "svg_sha256": "8cfe9bed0108adcc8fa8d3c3ebe51a3aa0e7469c2bc5dabb596522252b4abf83"
+    },
+    {
+      "id": 105,
+      "code": "Г17",
+      "article": 101,
+      "annex": 4,
+      "method": "verified-vector",
+      "svg_sha256": "9da575c9502e6b8d2697b1d704dda6d3198f8c91c93d47c555b41cb06e707728"
+    },
+    {
+      "id": 106,
+      "code": "Г18",
+      "article": 102,
+      "annex": 4,
+      "method": "verified-vector",
+      "svg_sha256": "11a78afdd1b8e6a5e911cf2c75d0a48635abe7286bb5e447dc9fe7227577ebdc"
+    },
+    {
+      "id": 107,
+      "code": "Г19",
+      "article": 103,
+      "annex": 4,
+      "method": "redrawn",
+      "svg_sha256": "7690bfd27b90d1e17443d0651e748b67617b42b251f8dabc3971f76f91bb8cbe"
+    },
+    {
+      "id": 108,
+      "code": "Г20",
+      "article": 104,
+      "annex": 4,
+      "method": "redrawn",
+      "svg_sha256": "246ba2994f31a49c072f72eef2c5477eb245dd3440e5859170ca6407ea90580b"
+    },
+    {
+      "id": 109,
+      "code": "Д1",
+      "article": 109,
+      "annex": 5,
+      "method": "redrawn",
+      "svg_sha256": "062a3117debb04b51737b8da8992b3cf13bc0f48728824bf828805ed2a23acbf"
+    },
+    {
+      "id": 110,
+      "code": "Д2",
+      "article": 110,
+      "annex": 5,
+      "method": "redrawn",
+      "svg_sha256": "d7efe13369321a47d163c1099057bdc4b9658b8254fa2da8d85bbe6be762c74e"
+    },
+    {
+      "id": 111,
+      "code": "Д3",
+      "article": 111,
+      "annex": 5,
+      "method": "redrawn",
+      "svg_sha256": "6228eb3afb309d6b04a6dd4d826eedf788a86aee40b0365bce575ba9d4fe7e25"
+    },
+    {
+      "id": 112,
+      "code": "Д4",
+      "article": 112,
+      "annex": 5,
+      "method": "verified-vector",
+      "svg_sha256": "d9a707eea910d521dd6a8ed4e8f9f8266af73c88150df803c5eb338f464b95b1"
+    },
+    {
+      "id": 113,
+      "code": "Д5",
+      "article": 113,
+      "annex": 5,
+      "method": "verified-vector",
+      "svg_sha256": "192be177784b295d5baddb8c688364ba8c6475b68088ff6b92594dc8e784035c"
+    },
+    {
+      "id": 114,
+      "code": "Д6",
+      "article": 114,
+      "annex": 5,
+      "method": "verified-vector",
+      "svg_sha256": "8f477b87d432ea7265a756885e01349eb1fa1371c77d333a946f4e4f2f5842f3"
+    },
+    {
+      "id": 115,
+      "code": "Д7",
+      "article": 115,
+      "annex": 5,
+      "method": "refined-vector",
+      "svg_sha256": "1a1b91b9e83be01fcae6254d33c79cc3153aed8c84f2844b6a3d432723afe73e"
+    },
+    {
+      "id": 116,
+      "code": "Д7а",
+      "article": 115,
+      "annex": 5,
+      "method": "refined-vector",
+      "svg_sha256": "32f08bc02fa93754cd9810616f0d11799f72e479bccbcb7f60166a23d4eb5d1f"
+    },
+    {
+      "id": 117,
+      "code": "Д8",
+      "article": 116,
+      "annex": 5,
+      "method": "refined-vector",
+      "svg_sha256": "4161f3c12009ffa61aef67eff05e054e7026775c7abed32b1fd5545523c4217f"
+    },
+    {
+      "id": 118,
+      "code": "Д8а",
+      "article": 116,
+      "annex": 5,
+      "method": "refined-vector",
+      "svg_sha256": "d90ed0b0d560e292275df405dba8492c1b06c8b78745149da621ad36df52ba33"
+    },
+    {
+      "id": 119,
+      "code": "Д9",
+      "article": 117,
+      "annex": 5,
+      "method": "verified-vector",
+      "svg_sha256": "666b1dde3a2683fdc3a92f5c1f8fbe2b1165937d61e37599af46a3e7415667cf"
+    },
+    {
+      "id": 120,
+      "code": "Д10",
+      "article": 118,
+      "annex": 5,
+      "method": "verified-vector",
+      "svg_sha256": "8c7456198093fbda37bb8674fa62cb3553f60f542908ecfd3d04511e4f2c4148"
+    },
+    {
+      "id": 121,
+      "code": "Д11",
+      "article": 119,
+      "annex": 5,
+      "method": "redrawn",
+      "svg_sha256": "150a18dbac9caa3f3b3a8e2bb96014d5e749649ce88c70e09542618a7305d4d9"
+    },
+    {
+      "id": 122,
+      "code": "Д12",
+      "article": 120,
+      "annex": 5,
+      "method": "redrawn",
+      "svg_sha256": "efd62be5485dacfc729270d79bb75700026754f01bf7e0710b883bcce73a886f"
+    },
+    {
+      "id": 123,
+      "code": "Д13",
+      "article": 122,
+      "annex": 5,
+      "method": "verified-vector",
+      "svg_sha256": "05f10140a32477214715e46d80338d436e3f130085122cc7344ba8c3df92e214"
+    },
+    {
+      "id": 125,
+      "code": "Д14",
+      "article": 122,
+      "annex": 5,
+      "method": "verified-vector",
+      "svg_sha256": "441ac96260f6e6a1448a3335c14ca83dd48dfb7628853351c2ba8a43b6c8323d"
+    },
+    {
+      "id": 127,
+      "code": "Д15",
+      "article": 123,
+      "annex": 5,
+      "method": "redrawn",
+      "svg_sha256": "cc8de78670b54fbaa45a63b0ad76d399b062ce51ee850df4245f28e3bff847c1"
+    },
+    {
+      "id": 128,
+      "code": "Д16",
+      "article": 123,
+      "annex": 5,
+      "method": "redrawn",
+      "svg_sha256": "e554555683a133515490613de95763d1a9fbf3b6c02c9d4f36bbb120e37133e1"
+    },
+    {
+      "id": 129,
+      "code": "Д17",
+      "article": 124,
+      "annex": 5,
+      "method": "redrawn",
+      "svg_sha256": "1b3a23ff73fdd20106f5a011cf47cdc7b1970a6d6d321b8d826a1a4eed1fc570"
+    },
+    {
+      "id": 130,
+      "code": "Д18",
+      "article": 125,
+      "annex": 5,
+      "method": "verified-vector",
+      "svg_sha256": "dbed4684a61bc24ebc216a17591dba600ee838fdaef25e9a95d7c7519fc907dd"
+    },
+    {
+      "id": 131,
+      "code": "Д19",
+      "article": 126,
+      "annex": 5,
+      "method": "verified-vector",
+      "svg_sha256": "f62622a1884a456acc416d6f61a1e9538fe71c2c0bd53f87dd7c7d7486c51d97"
+    },
+    {
+      "id": 132,
+      "code": "Д20",
+      "article": 126,
+      "annex": 5,
+      "method": "redrawn",
+      "svg_sha256": "9ef193d41a11952563d5c25a6aef32a28340b4f808ac875b6ca6d327ae303150"
+    },
+    {
+      "id": 133,
+      "code": "Д21",
+      "article": 127,
+      "annex": 5,
+      "method": "verified-vector",
+      "svg_sha256": "1edde4647ad5834b6d0f9e499a260a2af4dae5c4962fa7a7388e64701055756d"
+    },
+    {
+      "id": 134,
+      "code": "Д22",
+      "article": 128,
+      "annex": 5,
+      "method": "redrawn",
+      "svg_sha256": "dd1f143e66e7c332613f3aa61f7d633fa5c7cff71c58b7095dc5c9a860097ebc"
+    },
+    {
+      "id": 135,
+      "code": "Д23",
+      "article": 128,
+      "annex": 5,
+      "method": "redrawn",
+      "svg_sha256": "8a2297bbfca235d94e6a427ef7469d411715f4cf6e1625a1e1dec81bfcc9bf24"
+    },
+    {
+      "id": 136,
+      "code": "Д24",
+      "article": 128,
+      "annex": 5,
+      "method": "redrawn",
+      "svg_sha256": "9813c22c65202c5966c40aff0d4027573e87274f50fcafbf82f75e1629988771"
+    },
+    {
+      "id": 137,
+      "code": "Д25",
+      "article": 129,
+      "annex": 5,
+      "method": "redrawn",
+      "svg_sha256": "4d0be28c516076305b61de8ff0a6ac69c761dbb99be889005920cf5d576a0d24"
+    },
+    {
+      "id": 138,
+      "code": "Д25.1",
+      "article": 129,
+      "annex": 5,
+      "method": "redrawn",
+      "svg_sha256": "01eadbe2ea9a59f93636fda9976a9dbba12e5319086cd52366d50410d2b5794d"
+    },
+    {
+      "id": 139,
+      "code": "Д25.2",
+      "article": 129,
+      "annex": 5,
+      "method": "redrawn",
+      "svg_sha256": "d3ad45dad7fc5b2d0432db5cccc42df7a5f57415f40847a5c902e794dcea19c6"
+    },
+    {
+      "id": 140,
+      "code": "Д26",
+      "article": 130,
+      "annex": 5,
+      "method": "redrawn",
+      "svg_sha256": "b85f0dd75dd54ca728c11984c298b906d60957b0bf07b8026f7fcd256a8fca49"
+    },
+    {
+      "id": 141,
+      "code": "Д27",
+      "article": 131,
+      "annex": 5,
+      "method": "redrawn",
+      "svg_sha256": "cc68467a254190009729a7c92e3ca952042e08ead73f7c7c552d4a6b36072417"
+    },
+    {
+      "id": 142,
+      "code": "Д28",
+      "article": 132,
+      "annex": 5,
+      "method": "verified-vector",
+      "svg_sha256": "9d331a783b94e8ad3da1b974838176d130aaf2c247f37eb71de88fa552fd9be2"
+    },
+    {
+      "id": 143,
+      "code": "Е1",
+      "article": 137,
+      "annex": 6,
+      "method": "verified-vector",
+      "svg_sha256": "0c2376bc07458ae92dbe9981ae6ca4c00567c3690b30c3056570ea2441f8ac7a"
+    },
+    {
+      "id": 144,
+      "code": "Е2",
+      "article": 138,
+      "annex": 6,
+      "method": "redrawn",
+      "svg_sha256": "ba80c0363a4b5fd6f2f18c8986d7879b558c0119407beea3493db7f99d150b52"
+    },
+    {
+      "id": 145,
+      "code": "Е3",
+      "article": 139,
+      "annex": 6,
+      "method": "redrawn",
+      "svg_sha256": "9ceb0d922e0e81a8f04bce8f06796e2e35f0fe614e10ed8f38a05cf5cc028e08"
+    },
+    {
+      "id": 146,
+      "code": "Е4",
+      "article": 140,
+      "annex": 6,
+      "method": "redrawn",
+      "svg_sha256": "b2c3f27a88cf94f3567464ce63c85cb07543d4f4f523f22c39a4c4490b2627cc"
+    },
+    {
+      "id": 147,
+      "code": "Е5",
+      "article": 140,
+      "annex": 6,
+      "method": "redrawn",
+      "svg_sha256": "4f6955b96adf97bdde1d860c48104f98d93a1383fba9965d4705e5be1ba65759"
+    },
+    {
+      "id": 148,
+      "code": "Е6",
+      "article": 140,
+      "annex": 6,
+      "method": "redrawn",
+      "svg_sha256": "614054347ae4d27bea6282d4ab78cbd248e4f96e38b3581c7a20e3dd379254da"
+    },
+    {
+      "id": 149,
+      "code": "Е7",
+      "article": 140,
+      "annex": 6,
+      "method": "redrawn",
+      "svg_sha256": "8beba66c177028c044b8d7bb1101ab5856457c9d35af4ed0cd416d53254d5273"
+    },
+    {
+      "id": 150,
+      "code": "Е8",
+      "article": 140,
+      "annex": 6,
+      "method": "refined-vector",
+      "svg_sha256": "60e4694c06d84432002d7a660eed4a26b642b1b88499f59565548fd069249fd0"
+    },
+    {
+      "id": 151,
+      "code": "Е9",
+      "article": 140,
+      "annex": 6,
+      "method": "redrawn",
+      "svg_sha256": "46eadb31f0d80be4baec75e7d71c52b192a0e0310ddf96af29c22568c85d8a50"
+    },
+    {
+      "id": 152,
+      "code": "Е10",
+      "article": 140,
+      "annex": 6,
+      "method": "refined-vector",
+      "svg_sha256": "3a66f613b13d09d191d7b86620505d1727cd2667942c67bcdd2a884257d8ee36"
+    },
+    {
+      "id": 153,
+      "code": "Е11",
+      "article": 140,
+      "annex": 6,
+      "method": "refined-vector",
+      "svg_sha256": "a090eb919eb1901f6a8fa6fff953f1d9f50c8eba94635cf1cae67bb5921a396f"
+    },
+    {
+      "id": 154,
+      "code": "Е12",
+      "article": 140,
+      "annex": 6,
+      "method": "refined-vector",
+      "svg_sha256": "5ab654cbbdc8072dfa6a62a2cf9569eaefa33a99b5cf1cd4cb350a30198dbbb2"
+    },
+    {
+      "id": 155,
+      "code": "Е13",
+      "article": 140,
+      "annex": 6,
+      "method": "redrawn",
+      "svg_sha256": "2450f5c70bfc8f587d2bb9e639131cf0ceb0bda702c37ddb01a10d2b4aab8244"
+    },
+    {
+      "id": 156,
+      "code": "Е14",
+      "article": 140,
+      "annex": 6,
+      "method": "redrawn",
+      "svg_sha256": "2496b073d8d85e5c52cc38f4ccb3838a75e40a76d51f17dcdae18bee530f24f3"
+    },
+    {
+      "id": 157,
+      "code": "Е15",
+      "article": 140,
+      "annex": 6,
+      "method": "redrawn",
+      "svg_sha256": "73e08f6196f66fe5949c98a82fdff372a2992640963390861de1dc4b2d3a1f1b"
+    },
+    {
+      "id": 158,
+      "code": "Е16",
+      "article": 140,
+      "annex": 6,
+      "method": "redrawn",
+      "svg_sha256": "3b0790270c0826c58c283ff53b2958209214d050ffe3bb406d93344d2937e625"
+    },
+    {
+      "id": 159,
+      "code": "Е17",
+      "article": 140,
+      "annex": 6,
+      "method": "refined-vector",
+      "svg_sha256": "7a21cb7684607714fa9a13eb457f2ce841627d1f1eb5e7a2a10e1099f4003d45"
+    },
+    {
+      "id": 160,
+      "code": "Е18",
+      "article": 140,
+      "annex": 6,
+      "method": "refined-vector",
+      "svg_sha256": "45975bbd8780ac9a1bdfe021e826106b2672d0a4870dc21f84e3817283b8db8d"
+    },
+    {
+      "id": 161,
+      "code": "Е19",
+      "article": 140,
+      "annex": 6,
+      "method": "verified-vector",
+      "svg_sha256": "fa84568ba7657083a314631b7e8293abcc30e7e23682998e3bb9b919d4e324f0"
+    },
+    {
+      "id": 162,
+      "code": "Е20",
+      "article": 141,
+      "annex": 6,
+      "method": "redrawn",
+      "svg_sha256": "17cc88a40c6cb765d595f73c7777db17a8d5c719ab8328424d7e5ea4a146e4dc"
+    },
+    {
+      "id": 163,
+      "code": "Е21",
+      "article": 142,
+      "annex": 6,
+      "method": "redrawn",
+      "svg_sha256": "1cd56ef86669822a098667d75af4b9a8bae8015c924eed63342e761964fbab73"
+    },
+    {
+      "id": 164,
+      "code": "Е22",
+      "article": 143,
+      "annex": 6,
+      "method": "refined-vector",
+      "svg_sha256": "4019cae36752e90acc364f360a164f44d7ccd7c2cb99c6ec09ed11dd9049b1a9"
+    },
+    {
+      "id": 165,
+      "code": "Е23",
+      "article": 144,
+      "annex": 6,
+      "method": "redrawn",
+      "svg_sha256": "ef7b071d93a2c5b1a82ccb0c3ec94de9300393867a8a9f0138350ceda83dd40b"
+    },
+    {
+      "id": 166,
+      "code": "Е24",
+      "article": 145,
+      "annex": 6,
+      "method": "redrawn",
+      "svg_sha256": "6ff1a0b83d2213309a0a2c7e9b5baedab781a11f511683a1df5c88887e217285"
+    },
+    {
+      "id": 167,
+      "code": "Е25",
+      "article": 140,
+      "annex": 6,
+      "method": "redrawn",
+      "svg_sha256": "ad45f7816e460710d34de41b9ac6d572945f91de3d7b74fc965eee3dfba28052"
+    },
+    {
+      "id": 168,
+      "code": "Е26",
+      "article": 140,
+      "annex": 6,
+      "method": "redrawn",
+      "svg_sha256": "3746a9c91058978a403210117a80299a8280e208c24135bbf4dea8aa1e705520"
+    },
+    {
+      "id": 169,
+      "code": "Ж1",
+      "article": 154,
+      "annex": 7,
+      "method": "redrawn",
+      "svg_sha256": "fc284cc99c06325eb06636c64bcd5049282d70932ddd5a35e83d59a91f1af784"
+    },
+    {
+      "id": 170,
+      "code": "Ж2",
+      "article": 156,
+      "annex": 7,
+      "method": "redrawn",
+      "svg_sha256": "6cbac0973a6af19a06f2e9b5f61ec5e79144b376541c011e2fbb26e73e4f78c0"
+    },
+    {
+      "id": 171,
+      "code": "Ж3",
+      "article": 157,
+      "annex": 7,
+      "method": "redrawn",
+      "svg_sha256": "31085a5a2e40e04eaf38f2c3d41cafe9d9e8cb369a2ad32240bf3f85ffe28907"
+    },
+    {
+      "id": 172,
+      "code": "Ж4",
+      "article": 159,
+      "annex": 7,
+      "method": "redrawn",
+      "svg_sha256": "f17a4a88e65869240ebf7db0a64f2ff99d3f25958a7152d6f88bfc98e18d2465"
+    },
+    {
+      "id": 173,
+      "code": "Ж5",
+      "article": 160,
+      "annex": 7,
+      "method": "redrawn",
+      "svg_sha256": "b4bd524cb2156d816192f8d3c2014124f8cef2275095bdac84943f49cf21d7b8"
+    },
+    {
+      "id": 174,
+      "code": "Ж6",
+      "article": 161,
+      "annex": 7,
+      "method": "redrawn",
+      "svg_sha256": "fcb87b4b2e00ea9965400ee9e24463aeee2b5d5d3e41de61872e4741ef21590e"
+    },
+    {
+      "id": 175,
+      "code": "Ж7",
+      "article": 162,
+      "annex": 7,
+      "method": "redrawn",
+      "svg_sha256": "73bdc1c6ce372b2de6799afe1051677741629918cf736f289ddb638b6b6c7e89"
+    },
+    {
+      "id": 176,
+      "code": "Ж8",
+      "article": 163,
+      "annex": 7,
+      "method": "official-vector-trace",
+      "svg_sha256": "d8f1e3e13221508bcaccae3acac986b79fd3e707b1e91196382456f4e1f691d3"
+    },
+    {
+      "id": 177,
+      "code": "Ж9",
+      "article": 164,
+      "annex": 7,
+      "method": "redrawn",
+      "svg_sha256": "5821b5a6fc56841c52b48812222dbeec363fbb37f532dc139d588f18567feea5"
+    },
+    {
+      "id": 178,
+      "code": "Ж10",
+      "article": 165,
+      "annex": 7,
+      "method": "redrawn",
+      "svg_sha256": "d43a186199d5c671d9667e6a36504c3973a9147f2244c4d56028c957ab9e7f64"
+    },
+    {
+      "id": 179,
+      "code": "Ж11",
+      "article": 166,
+      "annex": 7,
+      "method": "redrawn",
+      "svg_sha256": "c24f82e691f77b4fc08744b15a4db46e27cf27da1fd7e1c4497efa04011bca08"
+    },
+    {
+      "id": 180,
+      "code": "Ж12",
+      "article": 167,
+      "annex": 7,
+      "method": "redrawn",
+      "svg_sha256": "fc21bddc1f90bcd56da10add4b6dfc87df4911afe403c71fc526ba3bbb0e50ec"
+    },
+    {
+      "id": 181,
+      "code": "Ж13",
+      "article": 168,
+      "annex": 7,
+      "method": "verified-vector",
+      "svg_sha256": "53f98a603ec74230098b7de684685fffc2e41920665b84de587d0f9ff57cc69b"
+    },
+    {
+      "id": 182,
+      "code": "Ж14",
+      "article": 169,
+      "annex": 7,
+      "method": "redrawn",
+      "svg_sha256": "a563daf0893dd32a60884ddc8ca8b622c86d5c2e3e92d951cecf1581944ef139"
+    },
+    {
+      "id": 183,
+      "code": "Ж15",
+      "article": 170,
+      "annex": 7,
+      "method": "redrawn",
+      "svg_sha256": "448fcf83fee3039f7e3f896a4334f0a3e09872787bef14c52983e526be463a18"
+    },
+    {
+      "id": 184,
+      "code": "Ж16",
+      "article": 171,
+      "annex": 7,
+      "method": "official-vector-trace",
+      "svg_sha256": "a19dd13059255124cc020f16d8b81d54e29ab1f8dc1fa13a0985b6208eb3ac42"
+    },
+    {
+      "id": 185,
+      "code": "Ж18",
+      "article": 172,
+      "annex": 7,
+      "method": "redrawn",
+      "svg_sha256": "02a9be44496980ccea439023a9624044fce1961d28fc33419a03a0758c48c7eb"
+    },
+    {
+      "id": 186,
+      "code": "Ж19",
+      "article": 173,
+      "annex": 7,
+      "method": "verified-vector",
+      "svg_sha256": "0bb6d645b5f5cb857176f8a51e07b730c881c9b44b2552ff6d280f5012c238a8"
+    },
+    {
+      "id": 187,
+      "code": "Ж20.1",
+      "article": 174,
+      "annex": 7,
+      "method": "verified-vector",
+      "svg_sha256": "f992bec102d03e06a14ac7bf8a4858c01af5940a843d889cd07ef0dc37c77310"
+    },
+    {
+      "id": 188,
+      "code": "Ж20.2",
+      "article": 174,
+      "annex": 7,
+      "method": "verified-vector",
+      "svg_sha256": "00e13f65f87e3eb108ab6b8378dd9ad2693b4603e77db3d54ab993238b5d3aa3"
+    },
+    {
+      "id": 189,
+      "code": "Ж21",
+      "article": 174,
+      "annex": 7,
+      "method": "redrawn",
+      "svg_sha256": "9b405e55cc20971fd46225c850e9746f7a866d1854da6ebe72e9940018407ca8"
+    },
+    {
+      "id": 190,
+      "code": "Ж22",
+      "article": 175,
+      "annex": 7,
+      "method": "verified-vector",
+      "svg_sha256": "71c719aeab7bb11a16ea5d7e9a0405ba6174597272d385470441e66942e90120"
+    },
+    {
+      "id": 191,
+      "code": "Ж25.1",
+      "article": 176,
+      "annex": 7,
+      "method": "redrawn",
+      "svg_sha256": "17d57c8bee148c722ba0a25499872b363c5c2c509a394bf89adac7a849da1ed7"
+    },
+    {
+      "id": 192,
+      "code": "Ж25.2",
+      "article": 176,
+      "annex": 7,
+      "method": "redrawn",
+      "svg_sha256": "7f6b76ca10553fcdf092ff0487dfba2a2c8ba8285434b194d4ef8125246fefb6"
+    },
+    {
+      "id": 193,
+      "code": "Т1",
+      "article": 180,
+      "annex": 8,
+      "method": "verified-vector",
+      "svg_sha256": "9c1e349b53797b7e62ee7e796e4b134df25c47586e0ad60331c696dac307fd1d"
+    },
+    {
+      "id": 194,
+      "code": "Т2",
+      "article": 181,
+      "annex": 8,
+      "method": "verified-vector",
+      "svg_sha256": "38f60b4ca8a79ef61bf1c2283d546e588e14965554f65b4805b583b1f293e8a9"
+    },
+    {
+      "id": 195,
+      "code": "Т3",
+      "article": 182,
+      "annex": 8,
+      "method": "verified-vector",
+      "svg_sha256": "c5b2931fe1ca2927bf7426d8dfc6aa2f5a2c34ed721077075711d63329d8da79"
+    },
+    {
+      "id": 196,
+      "code": "Т4",
+      "article": 182,
+      "annex": 8,
+      "method": "verified-vector",
+      "svg_sha256": "85c1f04f136b81da0c85607312a709f83e1b87f746580f906cfb22a4835c6792"
+    },
+    {
+      "id": 197,
+      "code": "Т5",
+      "article": 182,
+      "annex": 8,
+      "method": "verified-vector",
+      "svg_sha256": "703e772aa59ee8561c522d1aad30e1d219ae1fc77e82004bb74879777287f889"
+    },
+    {
+      "id": 198,
+      "code": "Т6",
+      "article": 183,
+      "annex": 8,
+      "method": "redrawn",
+      "svg_sha256": "f994cff75d2828d734f75f9b76505e3146ce70d076df1ad1c1fe91b34fe2d6c3"
+    },
+    {
+      "id": 199,
+      "code": "Т7",
+      "article": 183,
+      "annex": 8,
+      "method": "redrawn",
+      "svg_sha256": "c42b0bf3a96e2597e69da76becf2f7c4ae724743765c5f5776c63eb93f69c2b7"
+    },
+    {
+      "id": 200,
+      "code": "Т8",
+      "article": 184,
+      "annex": 8,
+      "method": "verified-vector",
+      "svg_sha256": "b6e02b6118fec062c3a5586c5fd6a78a4ff261663353a7431b1db1d07dbd21f8"
+    },
+    {
+      "id": 201,
+      "code": "Т9",
+      "article": 185,
+      "annex": 8,
+      "method": "redrawn",
+      "svg_sha256": "92c49b6216857a02609ac6ab1e042eeb230dba85d41e3841425e4b0d7dd9282c"
+    },
+    {
+      "id": 202,
+      "code": "Т10",
+      "article": 186,
+      "annex": 8,
+      "method": "redrawn",
+      "svg_sha256": "e75f92c90a63d517aeb485059c2174b917882f5718d42960ecff377ec2a0f669"
+    },
+    {
+      "id": 203,
+      "code": "Т11",
+      "article": 187,
+      "annex": 8,
+      "method": "verified-vector",
+      "svg_sha256": "f0f0c037d0d3b39e34d5a319ec9a50dddd0ba58c0d08bec3036d22a07219a955"
+    },
+    {
+      "id": 204,
+      "code": "Т12",
+      "article": 188,
+      "annex": 8,
+      "method": "official-vector-trace",
+      "svg_sha256": "25e6506e056191133f92cfc506619249d947484fef58e103fa956f59e501ea67"
+    },
+    {
+      "id": 205,
+      "code": "Т13",
+      "article": 189,
+      "annex": 8,
+      "method": "verified-vector",
+      "svg_sha256": "bb9b1d59cabf3fe61ac4d6fa00346c9fb1cd244fa9d7ed4ffce037b8063087f8"
+    },
+    {
+      "id": 206,
+      "code": "Т14",
+      "article": 190,
+      "annex": 8,
+      "method": "verified-vector",
+      "svg_sha256": "edb39241a33f02f916984da87d1a316dab719e98d67c9ebeada7b2e0f84a7d99"
+    },
+    {
+      "id": 207,
+      "code": "Т14.1",
+      "article": 190,
+      "annex": 8,
+      "method": "redrawn",
+      "svg_sha256": "b68f9233df10506041acfcfcf6d285a4dd1ed6e8f07d2dc4bbd0b215dc454609"
+    },
+    {
+      "id": 208,
+      "code": "Т15",
+      "article": 191,
+      "annex": 8,
+      "method": "redrawn",
+      "svg_sha256": "c3f065ed545718904b6b4916bd5624dd87741c9fb4fb326bab4ba89d0560562d"
+    },
+    {
+      "id": 209,
+      "code": "Т16",
+      "article": 191,
+      "annex": 8,
+      "method": "redrawn",
+      "svg_sha256": "11d157d7095dc3d16ea5b561adf1832b20c3c58d660c1d791ba9cf7ac546106e"
+    },
+    {
+      "id": 210,
+      "code": "Т17",
+      "article": 192,
+      "annex": 8,
+      "method": "verified-vector",
+      "svg_sha256": "bfd5cb1de2941dda07619dce8a12fc911efa1e628be3846229f9852b51ea25e8"
+    },
+    {
+      "id": 211,
+      "code": "Т18.1",
+      "article": 193,
+      "annex": 8,
+      "method": "official-vector-trace",
+      "svg_sha256": "130c74b459c9defb8eb101aa7922fa31e577eac23b15cd44aa79e4edfba9ade4"
+    },
+    {
+      "id": 212,
+      "code": "Т18.2",
+      "article": 194,
+      "annex": 8,
+      "method": "official-vector-trace",
+      "svg_sha256": "c1bb8e1297dff3f893a43725ac24427738373998169ebadca60522c1b69a8e62"
+    }
+  ]
+}

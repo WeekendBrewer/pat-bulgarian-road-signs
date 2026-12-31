@@ -1,5 +1,8 @@
+# Current revision
+The Pages index.html is the current source of truth; the original development archive predates the catalog update. The new 211-entry data array has meaning and article fields. Keep sign identity and bilingual text consistent with CATALOG_AUDIT.json, source articles and statutory artwork. Recompute sw.js cache key if index.html changes.
+
 # Continue from checkpoint 3
-Extract PAT_Development.zip as a folder named work beside an outputs folder. Read PROJECT_STATUS.md and SOURCES.md first. Open the included HTML directly for the shipped experience. Do not edit compiled HTML by hand.
+Extract PAT_Development.zip as a folder named work beside an outputs folder. Read PROJECT_STATUS.md and SOURCES.md first. Open the included HTML directly for the shipped experience. The following describes the original milestone-3 build workflow, not the later revised Pages catalog.
 
 Development only
 1. Python 3.11+ with Pillow builds everything offline from the archived Bulgarian ministry DOCX. Run python build.py 3 --zip in work. Output in ../outputs includes the HTML, the Pages archive and the development ZIP. The intermediate pages folder is deployable. The cache key automatically changes with app, icon, manifest or worker contents.

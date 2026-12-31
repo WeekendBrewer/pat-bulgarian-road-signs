@@ -1,6 +1,6 @@
 const base=self.registration.scope
 const prefix='pat:'+base+':'
-const cacheKey=prefix+'82eac44227cb'
+const cacheKey=prefix+'catalog-v2-f65cea752373'
 const assets=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png']
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const cache=await caches.open(cacheKey)
